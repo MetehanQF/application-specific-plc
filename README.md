@@ -59,8 +59,7 @@ tools/                 sync_from_local.ps1 — yerel çalışma klasörlerinden 
 ## OpenPLC Editor fork'u
 
 Editör değişiklikleri (STM32F407 Discovery desteği) ayrı bir fork'ta, `stm32f407-port` dalında tutuluyor:
-<!-- Fork GitHub'a yüklendiğinde linki buraya ekleyin -->
-`https://github.com/<kullanıcı>/openplc-editor/tree/stm32f407-port`
+[MetehanQF/openplc-editor @ stm32f407-port](https://github.com/MetehanQF/openplc-editor/tree/stm32f407-port)
 
 Bu repodaki `firmware/openplc-f407/board-package` o dalın `f407-board-dev` klasörünün kopyasıdır.
 
