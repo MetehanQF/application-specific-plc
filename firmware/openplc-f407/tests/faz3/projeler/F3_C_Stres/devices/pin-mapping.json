@@ -1,0 +1,76 @@
+{
+  "STM32F407 Discovery Timing (SWD)": [
+    {
+      "pin": "PA0",
+      "pinType": "digitalInput",
+      "address": "%IX0.0",
+      "alias": ""
+    },
+    {
+      "pin": "PD12",
+      "pinType": "digitalOutput",
+      "address": "%QX0.0",
+      "alias": ""
+    },
+    {
+      "pin": "PD13",
+      "pinType": "digitalOutput",
+      "address": "%QX0.1",
+      "alias": ""
+    },
+    {
+      "pin": "PD14",
+      "pinType": "digitalOutput",
+      "address": "%QX0.2",
+      "alias": ""
+    },
+    {
+      "pin": "PD15",
+      "pinType": "digitalOutput",
+      "address": "%QX0.3",
+      "alias": ""
+    },
+    {
+      "pin": "PE11",
+      "pinType": "analogInput",
+      "address": "%IW0",
+      "alias": ""
+    },
+    {
+      "pin": "PE12",
+      "pinType": "analogInput",
+      "address": "%IW1",
+      "alias": ""
+    },
+    {
+      "pin": "PE13",
+      "pinType": "analogInput",
+      "address": "%IW2",
+      "alias": ""
+    },
+    {
+      "pin": "PE14",
+      "pinType": "analogInput",
+      "address": "%IW3",
+      "alias": ""
+    },
+    {
+      "pin": "PD8",
+      "pinType": "analogInput",
+      "address": "%IW4",
+      "alias": ""
+    },
+    {
+      "pin": "PD9",
+      "pinType": "analogInput",
+      "address": "%IW5",
+      "alias": ""
+    },
+    {
+      "pin": "PD10",
+      "pinType": "analogInput",
+      "address": "%IW6",
+      "alias": ""
+    }
+  ]
+}

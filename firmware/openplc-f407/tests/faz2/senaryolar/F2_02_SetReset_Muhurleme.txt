@@ -1,0 +1,65 @@
+# baslangic
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 3 0
+# SET bobini a ile kurulur
+IN 0 1
+SCAN 1
+EXPECT 0 1
+# SET kalici (a birakildi)
+IN 0 0
+SCAN 3
+EXPECT 0 1
+# RESET bobini b ile siler
+IN 1 1
+SCAN 1
+EXPECT 0 0
+IN 1 0
+SCAN 1
+EXPECT 0 0
+# SET ve RESET ayni anda: sonraki rung (RESET) baskin
+IN 0 1
+IN 1 1
+SCAN 1
+EXPECT 0 0
+IN 0 0
+IN 1 0
+SCAN 1
+# muhurleme: START (c) ile calisir
+IN 2 1
+SCAN 1
+EXPECT 1 1
+# muhurleme: START birakilinca kendini tutar
+IN 2 0
+SCAN 5
+EXPECT 1 1
+# muhurleme: STOP (d) ile durur
+IN 3 1
+SCAN 1
+EXPECT 1 0
+# muhurleme: STOP birakilinca kapali kalir
+IN 3 0
+SCAN 3
+EXPECT 1 0
+# muhurleme: START ve STOP birlikte -> STOP baskin
+IN 2 1
+IN 3 1
+SCAN 1
+EXPECT 1 0
+IN 2 0
+IN 3 0
+SCAN 1
+# iki giris AND (a ve c) -> q2
+IN 0 1
+SCAN 1
+EXPECT 2 0
+IN 2 1
+SCAN 1
+EXPECT 2 1
+IN 0 0
+SCAN 1
+EXPECT 2 0
+# q3 hic kullanilmiyor
+EXPECT 3 0

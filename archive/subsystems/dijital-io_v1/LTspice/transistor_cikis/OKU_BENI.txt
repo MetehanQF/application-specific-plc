@@ -1,0 +1,18 @@
+Dijital cikis (PNP/sourcing) PRENSIP devresi - rapor icin
+Kartta ISO8200B kullanilacak; bu devre korumanin nasil calistigini gostermek icin.
+
+LTspice SEMALARI: DO_T1_nominal.asc, DO_T2_kisa_devre.asc, DO_T3_enduktif_yuk.asc -> cift tikla, Run.
+(AC_BJT_10mA.lib ve LTV354T_approx.asy ayni klasorde olmali; opto girisle ayni LTV-354T.)
+.cir dosyalari ayni devrenin metin hali (opto yerine basit model).
+Ic dugumler: V(xch:s), V(xch:g) (LTspice'ta ayirici ":" dir).
+T1 nominal: LTspice'ta ".step param VCC list 20.4 24 27.6" satirinin basindaki * isaretini kaldir.
+T2 kisa devre: ".step temp list 0 25 50" satirini ac. I(VL) cizdir.
+
+ngspice sonuclari (2026-11-10, yaklasik modeller):
+T1 450 mA: Ud = 0.42 / 0.48 / 0.55 V (20.4/24/27.6 V)  -> IEC sinir 3 V, OK
+    Vsg = 10.0 / 11.7 / 13.5 V, opto LED akimi 3.5 mA, acma ~70 us, kapama ~0.5-0.6 ms
+T2 kisa devre akimi: 0.71 A (0 C), 0.67 A (25 C), 0.63 A (50 C) -> 0.6 A ustunde sinirliyor
+    ama MOSFET kisa devrede 15-17 W yakar -> surekli kisa devreye dayanmaz, ek kapatma sart
+    (ISO8200B'de termal kapama bunu yapar; ayrik devrede MCU geri beslemesi ya da PTC gerekir)
+T3 enduktif yuk (53 ohm + 100 mH): kapanista OUT -0.79 V'a kenetlenir, Vds max 24.8 V
+T4 kapali kacak: ~0 (model ideal). Gercekte MOSFET Idss ~1 uA, IEC siniri 0.5 mA, OK

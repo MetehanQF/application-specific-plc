@@ -1,0 +1,36 @@
+// Board defines
+#define BOARD_STM32_F407VG_DISCOVERY
+
+
+//Program MD5
+#define PROGRAM_MD5 "8ca85cda3645da6c4ac7a6262c6126e9"
+
+//Debugger
+#define DEBUGGER_ENABLED
+#define DEBUG_IFACE Serial
+#define DEBUG_BAUD 115200
+#define DEBUG_SLAVE 1
+
+
+//IO Config
+#define PINMASK_DIN PA0
+#define PINMASK_AIN 
+#define PINMASK_DOUT PD12, PD13, PD14, PD15
+#define PINMASK_AOUT 
+#define NUM_DISCRETE_INPUT 1
+#define NUM_ANALOG_INPUT 0
+#define NUM_DISCRETE_OUTPUT 4
+#define NUM_ANALOG_OUTPUT 0
+
+
+
+//Process image
+#define MAX_DIGITAL_INPUT 8
+#define MAX_DIGITAL_OUTPUT 8
+#define MAX_ANALOG_INPUT 0
+#define MAX_ANALOG_OUTPUT 0
+#define MAX_REAL_INPUT 0
+#define MAX_REAL_OUTPUT 0
+#define MAX_MEMORY_WORD 0
+#define MAX_MEMORY_DWORD 0
+#define MAX_MEMORY_LWORD 0

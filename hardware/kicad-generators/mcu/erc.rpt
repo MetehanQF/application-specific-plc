@@ -1,0 +1,177 @@
+ERC report (2026-12-01T19:35:36, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(185.42 mm, 88.90 mm): Symbol U201 Pin 14 [NRST, Input, Line]
+[pin_not_driven]: Input pin not driven by any Output pins
+    ; error
+    @(185.42 mm, 93.98 mm): Symbol U201 Pin 94 [BOOT0, Input, Line]
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 88.90 mm): Global Label 'NRST'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 93.98 mm): Global Label 'BOOT0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 132.08 mm): Global Label 'DI0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 134.62 mm): Global Label 'DI1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 137.16 mm): Global Label 'DI2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 139.70 mm): Global Label 'DI3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 142.24 mm): Global Label 'DI4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 144.78 mm): Global Label 'DI5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 147.32 mm): Global Label 'DI6'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 149.86 mm): Global Label 'DI7'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 152.40 mm): Global Label 'DI8'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 157.48 mm): Global Label 'FAULT0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 160.02 mm): Global Label 'FAULT1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 162.56 mm): Global Label 'FAULT2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 165.10 mm): Global Label 'FAULT3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 167.64 mm): Global Label 'FAULT4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 170.18 mm): Global Label 'FAULT5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 175.26 mm): Global Label 'ETH_RST'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 177.80 mm): Global Label 'ETH_CS'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 180.34 mm): Global Label 'ETH_INT'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 182.88 mm): Global Label 'DO4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 185.42 mm): Global Label 'DO5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 187.96 mm): Global Label 'DO0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 190.50 mm): Global Label 'DO1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 193.04 mm): Global Label 'DO2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(180.34 mm, 195.58 mm): Global Label 'DO3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 88.90 mm): Global Label 'HSC0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 91.44 mm): Global Label 'HSC1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 99.06 mm): Global Label 'STM32_DAC1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 101.60 mm): Global Label 'STM32_DAC2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 104.14 mm): Global Label 'HSC2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 111.76 mm): Global Label 'PA9_U1TX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 114.30 mm): Global Label 'PA10_U1RX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 121.92 mm): Global Label 'SWDIO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 124.46 mm): Global Label 'SWCLK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 137.16 mm): Global Label 'BOOT1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 157.48 mm): Global Label 'TX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 160.02 mm): Global Label 'RX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 162.56 mm): Global Label 'DIR'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 165.10 mm): Global Label 'ETH_SCK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 167.64 mm): Global Label 'ETH_MISO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 170.18 mm): Global Label 'ETH_MOSI'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 175.26 mm): Global Label 'AI_I_ADC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 177.80 mm): Global Label 'AI_V_ADC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 180.34 mm): Global Label 'PT100_ADC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 185.42 mm): Global Label 'PT100_VREF'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 190.50 mm): Global Label 'RL0'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 193.04 mm): Global Label 'RL1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 195.58 mm): Global Label 'RL2'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 198.12 mm): Global Label 'RL3'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 200.66 mm): Global Label 'RL4'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(241.30 mm, 203.20 mm): Global Label 'RL5'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(309.88 mm, 168.91 mm): Global Label '24V_SENSE'
+
+ ** ERC messages: 55  Errors 2  Warnings 53
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

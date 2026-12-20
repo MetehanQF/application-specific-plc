@@ -1,0 +1,5 @@
+# USER basili acilis: R_TRIG M=0 oldugu icin CTU ve CTUD ilk taramada 1 sayar -> QD=0
+IN 0 1
+SCAN 1
+EXPECT 3 0
+EXPECT 1 1

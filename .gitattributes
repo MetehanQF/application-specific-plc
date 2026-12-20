@@ -1,0 +1,24 @@
+* text=auto
+
+# KiCad / LTspice metin dosyaları: satır sonlarını koru
+*.kicad_sch  text eol=lf
+*.kicad_pcb  text eol=lf
+*.kicad_pro  text eol=lf
+*.asc        -text
+*.asy        -text
+*.lib        -text
+*.net        -text
+
+# İkili dosyalar
+*.docx  binary
+*.pptx  binary
+*.xlsx  binary
+*.pdf   binary
+*.png   binary
+*.jpg   binary
+*.mp4   binary
+*.zip   binary
+*.vpp   binary
+*.bin   binary
+*.elf   binary
+*.hex   binary

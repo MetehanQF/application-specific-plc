@@ -1,0 +1,41 @@
+LTspice 24.1.8 for Windows
+Circuit: C:\Users\meteh\Desktop\PLC Devre\Analog IO\LTspice\analog_input_v2.net
+Start Time: Sat Nov 14 18:26:33 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+.step iin=0
+.step iin=0.004
+.step iin=0.012
+.step iin=0.02
+.step iin=0.021
+.step iin=0.022
+Total elapsed time: 0.679 seconds.
+
+Files loaded:
+C:\Users\meteh\Desktop\PLC Devre\Analog IO\LTspice\analog_input_v2.net
+C:\Users\meteh\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\meteh\Desktop\PLC Devre\Analog IO\LTspice\AIO_models.lib
+C:\Users\meteh\AppData\Local\LTspice\lib\sub\LT1013.sub
+
+
+Measurement: vadc_i
+  step	V(adc_i)	at
+     1	0.094523511827	0.049
+     2	0.677332103252	0.049
+     3	1.8429530859	0.049
+     4	3.00857400894	0.049
+     5	3.15427589417	0.049
+     6	3.29996824265	0.049
+
+Measurement: vadc_v
+  step	V(adc_v)	at
+     1	0.0985309556127	0.049
+     2	0.695527970791	0.049
+     3	1.8895509243	0.049
+     4	3.08357167244	0.049
+     5	3.23280096054	0.049
+     6	3.38165307045	0.049

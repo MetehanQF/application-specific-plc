@@ -1,0 +1,20 @@
+Version 4
+SymbolType CELL
+RECTANGLE Normal -80 -64 80 64
+WINDOW 0 0 -96 Center 2
+WINDOW 3 0 96 Center 1
+SYMATTR Prefix X
+SYMATTR Value ULN2003_1CH
+SYMATTR Description ULN2003A tek kanal (Darlington + sondurme diyodu)
+PIN -80 0 LEFT 8
+PINATTR PinName IN
+PINATTR SpiceOrder 1
+PIN 80 0 RIGHT 8
+PINATTR PinName OUT
+PINATTR SpiceOrder 2
+PIN 0 -64 TOP 8
+PINATTR PinName COM
+PINATTR SpiceOrder 3
+PIN 0 64 BOTTOM 8
+PINATTR PinName GND
+PINATTR SpiceOrder 4

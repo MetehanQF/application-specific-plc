@@ -1,0 +1,62 @@
+# baslangic: F_TRIG/N kontagi sahte darbe uretmez
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 3 0
+# P kontagi: a yukselen kenar -> SET q0
+IN 0 1
+SCAN 1
+EXPECT 0 1
+EXPECT 1 0
+# a basili kalinca tekrar tetiklenmez
+SCAN 5
+EXPECT 0 1
+EXPECT 1 0
+# N kontagi: a dusen kenar -> SET q1
+IN 0 0
+SCAN 1
+EXPECT 1 1
+# d ile iki bobin de resetlenir
+IN 3 1
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+IN 3 0
+SCAN 1
+# ayni taramada kenar + reset: reset rungu sonra -> baskin
+IN 0 1
+IN 3 1
+SCAN 1
+EXPECT 0 0
+IN 0 0
+IN 3 0
+SCAN 1
+IN 3 1
+SCAN 1
+IN 3 0
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+# R_TRIG blogu: b yukselince tek tarama darbe
+IN 1 1
+SCAN 1
+EXPECT 2 1
+EXPECT 3 0
+# R_TRIG darbesi bir sonraki taramada biter
+SCAN 1
+EXPECT 2 0
+# F_TRIG blogu: b dusunce tek tarama darbe
+IN 1 0
+SCAN 1
+EXPECT 3 1
+EXPECT 2 0
+# F_TRIG darbesi bir sonraki taramada biter
+SCAN 1
+EXPECT 3 0
+# hizli darbe: tarama arasinda acilip kapanan giris gorulmez
+IN 1 1
+IN 1 0
+SCAN 1
+EXPECT 2 0
+EXPECT 3 0

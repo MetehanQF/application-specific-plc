@@ -1,0 +1,22 @@
+# USER basili acilis: PD13 sonuk, CTU ilk taramada 1 sayar (R_TRIG), PD12 2 s sonra
+IN 0 1
+SCAN 1
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 0 0
+SCAN 99
+EXPECT 0 0
+SCAN 1
+EXPECT 0 1
+IN 0 0
+SCAN 1
+EXPECT 1 1
+# yalnizca 2 basis daha PD14'u yakar
+IN 0 1
+SCAN 1
+IN 0 0
+SCAN 1
+EXPECT 2 0
+IN 0 1
+SCAN 1
+EXPECT 2 1

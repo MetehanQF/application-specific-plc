@@ -1,0 +1,24 @@
+# KiCad yerel/yedek dosyaları
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.lck
+*-bak
+_autosave-*
+
+# LTspice üretilen dosyalar
+*.raw
+*.op.raw
+
+# OpenPLC / derleme
+build/
+node_modules/
+__pycache__/
+*.pyc
+
+# Office / Windows
+~$*
+*.lnk
+Thumbs.db
+desktop.ini

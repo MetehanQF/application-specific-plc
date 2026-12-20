@@ -1,0 +1,10 @@
+# USER basili acilis: TON ilk taramada baslar, 2 s de yesil
+IN 0 1
+SCAN 1
+EXPECT 0 0
+EXPECT 1 1
+EXPECT 2 1
+SCAN 99
+EXPECT 0 0
+SCAN 1
+EXPECT 0 1

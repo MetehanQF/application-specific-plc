@@ -1,0 +1,6 @@
+# acilis butonsuz: ilk taramada tum cikislar 0, flasor 480 ms sonra
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 3 0

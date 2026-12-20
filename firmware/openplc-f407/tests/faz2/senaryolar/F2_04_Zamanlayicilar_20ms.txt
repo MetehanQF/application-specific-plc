@@ -1,0 +1,99 @@
+# baslangic
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 3 0
+# TON: IN yukselir, Q hemen 0
+IN 0 1
+SCAN 1
+EXPECT 0 0
+# TON: PT dolmadan bir tarama once Q=0
+WAIT 980
+EXPECT 0 0
+# TON: tam PT=1s sonra Q=1
+SCAN 1
+EXPECT 0 1
+# TON: IN dusunce Q hemen 0
+IN 0 0
+SCAN 1
+EXPECT 0 0
+# TON reset: IN 500ms sonra birakilinca Q gelmez
+IN 0 1
+SCAN 1
+WAIT 500
+IN 0 0
+SCAN 1
+EXPECT 0 0
+# TON reset: yeniden basinca sure bastan sayilir
+IN 0 1
+SCAN 1
+WAIT 980
+EXPECT 0 0
+SCAN 1
+EXPECT 0 1
+IN 0 0
+SCAN 1
+# TOF: IN=1 iken Q=1
+IN 1 1
+SCAN 1
+EXPECT 1 1
+# TOF: IN dustu, PT boyunca Q=1
+IN 1 0
+SCAN 1
+WAIT 980
+EXPECT 1 1
+# TOF: PT sonunda Q=0
+SCAN 1
+EXPECT 1 0
+# TOF art arda: gecikme sirasinda IN tekrar 1 -> sure yeniden baslar
+IN 1 1
+SCAN 1
+IN 1 0
+SCAN 1
+WAIT 500
+IN 1 1
+SCAN 1
+EXPECT 1 1
+IN 1 0
+SCAN 1
+WAIT 980
+EXPECT 1 1
+SCAN 1
+EXPECT 1 0
+# TP: yukselen kenar 1s darbe baslatir
+IN 2 1
+SCAN 1
+EXPECT 2 1
+# TP: IN erken birakilsa da darbe surer
+IN 2 0
+SCAN 1
+WAIT 300
+EXPECT 2 1
+# TP art arda: darbe sirasinda yeniden tetikleme sureyi uzatmaz
+IN 2 1
+SCAN 1
+IN 2 0
+SCAN 1
+WAIT 620
+EXPECT 2 1
+SCAN 1
+EXPECT 2 0
+# TP: sure dolduktan sonra yeni kenar yeni darbe
+IN 2 1
+SCAN 1
+EXPECT 2 1
+IN 2 0
+WAIT 1000
+EXPECT 2 0
+# PT=50ms, tick=20ms: 40ms de Q=0
+IN 3 1
+SCAN 1
+SCAN 2
+EXPECT 3 0
+# PT=50ms, tick=20ms: ilk Q=1 60ms de (tarama katina yuvarlanir)
+SCAN 1
+EXPECT 3 1
+IN 3 0
+SCAN 1
+EXPECT 3 0

@@ -1,0 +1,14 @@
+* ULN2003A tek kanal yaklasik modeli (datasheet ic semasindan): 2.7k giris, Darlington, 7.2k/3k direncler,
+* OUT->COM sondurme diyodu, GND->OUT substrat diyodu. Pinler: IN OUT COM GND
+.subckt ULN2003_1CH IN OUT COM GND
+RIN IN B1 2.7k
+Q1 OUT B1 E1 QULN
+Q2 OUT E1 GND QULN2
+R1 B1 E1 7.2k
+R2 E1 GND 3k
+DCOM OUT COM DULN
+DSUB GND OUT DULN
+.model QULN NPN(Is=1e-14 Bf=100 Vaf=100 Cjc=5p Cje=8p Tf=1n Tr=100n)
+.model QULN2 NPN(Is=5e-14 Bf=60 Vaf=100 Rc=2 Cjc=15p Cje=25p Tf=2n Tr=300n)
+.model DULN D(Is=1n N=1.8 Rs=0.5 TT=20n)
+.ends

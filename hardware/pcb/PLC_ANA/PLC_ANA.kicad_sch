@@ -1,0 +1,387 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "70f11d69-2f21-47cc-bd44-15bff0f9ff29")
+	(paper "A3")
+	(title_block
+		(title "PLC Ana Şema")
+		(date "2026-11-21")
+		(rev "v1")
+	)
+	(lib_symbols)
+	(sheet
+		(at 318.77 19.05)
+		(size 71.12 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "02149a0f-0dee-4174-bba8-fa6a1c0af998")
+		(property "Sheetname" "Transistor_Cikis"
+			(at 318.77 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Transistor_Cikis.kicad_sch"
+			(at 318.77 72.9746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 93.98)
+		(size 69.85 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3727d06f-ccbc-4a70-8bb5-f8574502612d")
+		(property "Sheetname" "Role_Cikis"
+			(at 21.59 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Role_Cikis.kicad_sch"
+			(at 21.59 150.4446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 17.78)
+		(size 69.85 57.15)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3928abb7-811d-4cfc-ba9e-499ca2ba1921")
+		(property "Sheetname" "Guc"
+			(at 20.32 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "guc.kicad_sch"
+			(at 20.32 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 218.44 17.78)
+		(size 69.85 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8d51fc78-dcf5-49b6-95fd-5988158cbbe3")
+		(property "Sheetname" "HSC_Giris"
+			(at 218.44 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HSC_Giris.kicad_sch"
+			(at 218.44 74.2446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 17.78)
+		(size 72.39 57.15)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "968f4775-6111-4b33-af5a-d1c0d101820c")
+		(property "Sheetname" "Normal_Dijital_Giris"
+			(at 113.03 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Normal_Dijital_Giris.kicad_sch"
+			(at 113.03 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 113.03 93.98)
+		(size 69.85 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a1a1a1a1-0000-4000-8000-5f215a75ba84")
+		(property "Sheetname" "Analog_PT100"
+			(at 113.03 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PLC_Analog_PT100.kicad_sch"
+			(at 113.03 150.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 218.44 93.98)
+		(size 69.85 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "12adaa10-819c-4623-9cd5-e8b6275ee183")
+		(property "Sheetname" "Haberlesme"
+			(at 218.44 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PLC_Haberlesme.kicad_sch"
+			(at 218.44 150.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 318.77 93.98)
+		(size 69.85 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a4b35142-982a-41d2-83c8-41cfcb4850ee")
+		(property "Sheetname" "MCU"
+			(at 318.77 93.2684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PLC_MCU.kicad_sch"
+			(at 318.77 150.5746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PLC_ANA"
+				(path "/70f11d69-2f21-47cc-bd44-15bff0f9ff29"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

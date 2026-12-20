@@ -1,0 +1,84 @@
+LTspice 24.1.8 for Windows
+Circuit: C:\Users\meteh\Desktop\PLC Devre\PT100\LTspice\pt100_0-300C_TLV9062.net
+Start Time: Sat Nov 14 17:15:53 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Instance "u1:x1:M5": Length shorter than recommended for a level 2 MOSFET.
+Instance "u1:x1:M6": Length shorter than recommended for a level 2 MOSFET.
+Instance "u1:x1:M1": Length shorter than recommended for a level 2 MOSFET.
+Instance "u1:x1:M2": Length shorter than recommended for a level 2 MOSFET.
+Instance "u1:x1:M3": Length shorter than recommended for a level 2 MOSFET.
+Instance "u1:x1:M4": Length shorter than recommended for a level 2 MOSFET.
+Instance "u2:x1:M5": Length shorter than recommended for a level 2 MOSFET.
+Instance "u2:x1:M6": Length shorter than recommended for a level 2 MOSFET.
+Instance "u2:x1:M1": Length shorter than recommended for a level 2 MOSFET.
+Instance "u2:x1:M2": Length shorter than recommended for a level 2 MOSFET.
+Instance "u2:x1:M3": Length shorter than recommended for a level 2 MOSFET.
+Instance "u2:x1:M4": Length shorter than recommended for a level 2 MOSFET.
+Instance "u3:x1:M5": Length shorter than recommended for a level 2 MOSFET.
+Instance "u3:x1:M6": Length shorter than recommended for a level 2 MOSFET.
+Instance "u3:x1:M1": Length shorter than recommended for a level 2 MOSFET.
+Instance "u3:x1:M2": Length shorter than recommended for a level 2 MOSFET.
+Instance "u3:x1:M3": Length shorter than recommended for a level 2 MOSFET.
+Instance "u3:x1:M4": Length shorter than recommended for a level 2 MOSFET.
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+Gmin = 1.05116e-05
+vernier = 0.166667
+vernier = 0.222222
+Gmin = 6.62785e-06
+vernier = 0.296296
+vernier = 0.395061
+Gmin = 3.20919e-06
+vernier = 0.526748
+Gmin = 1.04813e-06
+vernier = 0.702331
+vernier = 0.936441
+Gmin = 1.71192e-07
+vernier = 1
+Gmin = 1.88579e-08
+Gmin = 2.02486e-09
+Gmin = 2.17417e-10
+Gmin = 2.3345e-11
+Gmin = 2.50665e-12
+Gmin = 2.69149e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+.step rpt=100
+.step rpt=119.4
+.step rpt=138.51
+.step rpt=157.33
+.step rpt=175.86
+.step rpt=194.1
+.step rpt=212.05
+Total elapsed time: 1.415 seconds.
+
+Files loaded:
+C:\Users\meteh\Desktop\PLC Devre\PT100\LTspice\pt100_0-300C_TLV9062.net
+C:\Users\meteh\AppData\Local\LTspice\lib\sub\ADI.lib
+C:\Users\meteh\Desktop\PLC Devre\PT100\LTspice\TLV9062_approx.lib
+
+
+Measurement: vadc
+  step	V(adc)	at
+     1	0.0963911935687	0.019
+     2	0.620339870453	0.019
+     3	1.13645637035	0.019
+     4	1.64474058151	0.019
+     5	2.14519262314	0.019
+     6	2.63781261444	0.019
+     7	3.12260007858	0.019

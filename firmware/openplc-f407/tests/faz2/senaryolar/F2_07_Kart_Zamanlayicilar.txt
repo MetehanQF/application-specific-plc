@@ -1,0 +1,97 @@
+# baslangic: tum LED sonuk
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 3 0
+# flasor: 460 ms de mavi sonuk
+SCAN 23
+EXPECT 3 0
+# flasor: 480 ms de mavi yanar
+SCAN 1
+EXPECT 3 1
+# flasor: 960 ms ye kadar yanik
+SCAN 24
+EXPECT 3 1
+# flasor: 980 ms de soner (500 ms acik)
+SCAN 1
+EXPECT 3 0
+# flasor: 1460 ms de hala sonuk
+SCAN 24
+EXPECT 3 0
+# flasor: 1480 ms de yeniden yanar (periyot tam 1 s)
+SCAN 1
+EXPECT 3 1
+# kisa basis: TOF ve TP hemen yanar, TON yanmaz
+IN 0 1
+SCAN 1
+EXPECT 0 0
+EXPECT 1 1
+EXPECT 2 1
+WAIT 480
+IN 0 0
+SCAN 1
+EXPECT 0 0
+EXPECT 1 1
+EXPECT 2 1
+# kisa basis: TP 2 s de soner
+SCAN 74
+EXPECT 2 1
+SCAN 1
+EXPECT 2 0
+EXPECT 1 1
+# kisa basis: TOF birakistan 2 s sonra soner
+SCAN 24
+EXPECT 1 1
+SCAN 1
+EXPECT 1 0
+EXPECT 0 0
+# uzun basis: TON 2 s de yanar, TP ayni anda soner
+IN 0 1
+SCAN 1
+EXPECT 1 1
+EXPECT 2 1
+SCAN 99
+EXPECT 0 0
+EXPECT 2 1
+SCAN 1
+EXPECT 0 1
+EXPECT 2 0
+# uzun basis: basili kaldikca yesil yanik
+SCAN 100
+EXPECT 0 1
+EXPECT 1 1
+EXPECT 2 0
+# uzun basis: birakinca yesil hemen soner, turuncu 2 s daha
+IN 0 0
+SCAN 1
+EXPECT 0 0
+EXPECT 1 1
+SCAN 99
+EXPECT 1 1
+SCAN 1
+EXPECT 1 0
+# art arda basis: TP uzamaz, TOF yeniden baslar
+IN 0 1
+SCAN 1
+SCAN 4
+IN 0 0
+SCAN 1
+SCAN 4
+IN 0 1
+SCAN 1
+EXPECT 1 1
+EXPECT 2 1
+SCAN 4
+IN 0 0
+SCAN 1
+SCAN 84
+EXPECT 2 1
+SCAN 1
+EXPECT 2 0
+EXPECT 1 1
+SCAN 14
+EXPECT 1 1
+SCAN 1
+EXPECT 1 0
+EXPECT 0 0

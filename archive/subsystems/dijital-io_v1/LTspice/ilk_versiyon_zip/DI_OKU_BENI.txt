@@ -1,0 +1,21 @@
+DIJITAL GIRIS - GUNCEL DEVRELER (2026-11-12)
+
+hscsiz_normal_giris/  Normal giris, 9 kanal
+  3.9k seri, 560 ohm sant, 100 nF, LTV-354T (tercihen -A sinifi), RPD 4.7k, yesil LED + 2.2k
+  LTV354T_normal_giris_3k9_560.asc  devre
+  Test1_50Hz_calisma.asc            50 Hz calisma
+  Test2_kacak_akim.asc              0-3 mA kacak taramasi (1.8 mA'de E_0 < 1.164 V olmali)
+  Test3_DC_esik.asc                 giris gerilimi taramasi (16.5 V'ta E_0 > 1.833 V olmali)
+
+hscli_hizli_giris/    HSC girisi, 3 kanal, 50 kHz
+  100 ohm + TVS, kopru, 2.7k seri, 560 ohm sant, ACPL-M61L (ters cikis: giris acik -> 0 V)
+  HSC_50kHz_testi.asc, HSC_DC_tarama.asc, HSC_kacak_testi.asc
+
+Her klasor kendi .asy/.lib dosyalariyla birlikte, oldugu gibi acilir.
+Eski/yedek devreler di_50khz altindaki diger klasorlerde duruyor (sade = zenerli yedek HSC, ltspice = eski karmasik devre).
+
+DIJITAL CIKIS - GUNCEL DEVRELER (2026-11-12)
+do_transistor_cikis/  Ilk transistorlu cikis devresi (PNP/sourcing): opto + P-MOSFET + RS 1R/QL akim siniri
+  DO_T1_nominal.asc (450 mA yuk), DO_T2_kisa_devre.asc (kisa devre akim siniri), DO_T3_enduktif_yuk.asc
+do_role_cikis/        Role kanali: ULN2003A (MCU'dan direkt), COM 24 V'a, durum LED'i 10k
+  ROLE_ULN2003_testi.asc

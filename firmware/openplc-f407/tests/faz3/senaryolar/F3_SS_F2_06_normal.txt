@@ -1,0 +1,6 @@
+# normal acilis: CTD.Q ve CTUD.QD ilk taramada 1 (CV=0)
+SCAN 1
+EXPECT 0 0
+EXPECT 1 1
+EXPECT 2 0
+EXPECT 3 1

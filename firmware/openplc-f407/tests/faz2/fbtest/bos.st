@@ -1,0 +1,4 @@
+PROGRAM bos
+  VAR x : BOOL; END_VAR
+  x := NOT x;
+END_PROGRAM

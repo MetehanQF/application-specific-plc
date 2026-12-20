@@ -1,0 +1,105 @@
+* ==========================================================================
+* custom_models.lib  -  LTspice standart kutuphanesinde olmayan parcalar
+* 24V -> 5V (LM2596-5.0) -> 3.3V (LD1117V33) guc karti
+* Not: Bunlar davranissal (behavioral) modellerdir, uretici modeli degildir.
+* ==========================================================================
+
+* --------------------------------------------------------------------------
+* LM2596-5.0  150 kHz buck regulator (davranissal, voltage-mode PWM)
+* Pin sirasi:  VIN  OUT  GND  FB  ON/OFF   (TO-220-5: 1 2 3 4 5)
+*  - Dahili 1.23V referans + 5V sabit bolucu (FB -> R1/R2)
+*  - UVLO ~4.5V, ON/OFF > 1.3V ise kapali, ~1 ms soft-start
+*  - Akim siniri modellenmedi
+* --------------------------------------------------------------------------
+.subckt LM2596_5 VIN OUT GND FB ONOFF
+R1 FB fbi 3.1k
+R2 fbi GND 1.01k
+Bss GND ss I=if(V(VIN,GND)>4.5 & V(ONOFF,GND)<1.3, 10u, -V(ss,GND)/1k)
+Css ss GND 10n
+Dss ss ssc DIDL
+Vssc ssc GND 1.3
+Bref ref GND V=1.23*min(1, max(0, V(ss,GND)))
+Gea GND comp ref fbi 100u
+Cc comp cz 330n
+Rz cz GND 2k
+Rc comp GND 100Meg
+Dh comp clh DIDL
+Vclh clh GND 1.05
+Dl GND comp DIDL
+Vsaw saw GND PULSE(0 1 0 6.647u 20n 0 6.667u)
+Bctl ctl GND V=if(V(comp,GND)>V(saw,GND) & V(VIN,GND)>4.5 & V(ONOFF,GND)<1.3, 1, 0)
+S1 VIN OUT ctl GND SWB
+Rq VIN GND 5k
+.model SWB SW(Ron=0.16 Roff=10Meg Vt=0.5 Vh=0.1)
+.model DIDL D(Ron=1m Roff=1G Vfwd=0)
+.ends LM2596_5
+
+* --------------------------------------------------------------------------
+* LD1117V33  3.3V LDO (davranissal)
+* Pin sirasi:  IN  OUT  GND
+*  - Dropout ~1.1V, akim siniri ~1.2A, ~5mA sukunet akimi
+* --------------------------------------------------------------------------
+.subckt LD1117V33 IN OUT GND
+Bv a GND V=min(3.3, max(V(IN,GND)-1.1, 0)) - 100*max(0, I(Vs)-1.2)
+Vs a b 0
+Rout b OUT 0.02
+Bi IN GND I=max(I(Vs),0) + 5m*min(1, max(V(IN,GND),0)/2)
+.ends LD1117V33
+
+* --------------------------------------------------------------------------
+* RXEF110  Littelfuse PTC resettable fuse (1.1A tutma, 2.2A atma, 72V)
+* Pin sirasi:  A  B
+*  - Basit termal model: V(t) = sicaklik artisi [K], esik ~100K
+*  - Rmin ~0.15 ohm, tetiklendiginde ~100 ohm
+* --------------------------------------------------------------------------
+.subckt RXEF110 A B
+Vs A x 0
+Br x B V=I(Vs)*(0.15 + 100/(1+exp(-(V(t)-100)/2)))
+Bp 0 t I=abs(V(x,B)*I(Vs))
+Rth t 0 150
+Cth t 0 10m
+.ends RXEF110
+
+* --------------------------------------------------------------------------
+* Diyot modelleri
+* --------------------------------------------------------------------------
+.model P6KE33A D(Is=1e-12 N=1.2 Rs=0.08 Cjo=1.5n BV=33 IBV=1m mfg=Littelfuse type=TVS)
+.model 1N5822 D(Is=31.7u Rs=0.0128 N=1.1 Cjo=461p M=0.47 Vj=0.6 BV=40 IBV=1m Eg=0.69 XTI=2 Iave=3 Vpk=40 mfg=Generic type=Schottky)
+.model LED_GREEN D(Is=2e-20 N=2 Rs=10 Cjo=20p Iave=20m Vpk=5 mfg=Generic type=LED)
+
+* ==========================================================================
+* v2 eklemeleri (Turkiye tedariki)
+* ==========================================================================
+* LM2596(HV)-ADJ: custom_models.lib'deki LM2596_5 ile ayni davranissal model, ic bolucu yok (FB = 1.23 V referansa)
+.subckt LM2596_ADJ VIN OUT GND FB ONOFF
+Bss GND ss I=if(V(VIN,GND)>4.5 & V(ONOFF,GND)<1.3, 10u, -V(ss,GND)/1k)
+Css ss GND 10n
+Dss ss ssc DIDL
+Vssc ssc GND 1.3
+Bref ref GND V=1.23*min(1, max(0, V(ss,GND)))
+Gea GND comp ref FB 100u
+Cc comp cz 330n
+Rz cz GND 2k
+Rc comp GND 100Meg
+Dh comp clh DIDL
+Vclh clh GND 1.05
+Dl GND comp DIDL
+Vsaw saw GND PULSE(0 1 0 6.647u 20n 0 6.667u)
+Bctl ctl GND V=if(V(comp,GND)>V(saw,GND) & V(VIN,GND)>4.5 & V(ONOFF,GND)<1.3, 1, 0)
+S1 VIN OUT ctl GND SWB
+Rq VIN GND 5k
+.model SWB SW(Ron=0.16 Roff=10Meg Vt=0.5 Vh=0.1)
+.model DIDL D(Ron=1m Roff=1G Vfwd=0)
+.ends LM2596_ADJ
+
+* --------------------------------------------------------------------------
+* PTC_1A25: 1,25 A tutma / ~2,5 A atma, 33 V SMD 2920 PTC (direnc.net)
+* RXEF110 modelinin ayni yapisi; Rmin ~0.1 ohm
+* --------------------------------------------------------------------------
+.subckt PTC_1A25 A B
+Vs A x 0
+Br x B V=I(Vs)*(0.1 + 100/(1+exp(-(V(t)-100)/2)))
+Bp 0 t I=abs(V(x,B)*I(Vs))
+Rth t 0 120
+Cth t 0 8m
+.ends PTC_1A25

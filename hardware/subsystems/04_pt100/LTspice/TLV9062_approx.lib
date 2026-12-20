@@ -1,0 +1,6 @@
+* TLV9062 yaklasik modeli: AD8608 dinamik modeli + ayarlanabilir giris offseti
+* Pin sirasi: In+ In- V+ V- OUT. TI resmi PSpice modeli gelince bununla degistirin.
+.subckt TLV9062 1 2 3 4 5 params: VOS=0
+VOS1 1 1i {VOS}
+X1 1i 2 3 4 5 AD8608
+.ends TLV9062

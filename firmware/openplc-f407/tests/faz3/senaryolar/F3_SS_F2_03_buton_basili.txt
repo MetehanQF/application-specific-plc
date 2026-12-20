@@ -1,0 +1,6 @@
+# USER basili acilis: N kontagi / F_TRIG sahte darbe uretmez, P kontagi ilk taramada SET eder
+IN 0 1
+SCAN 1
+EXPECT 0 1
+EXPECT 1 0
+EXPECT 3 0

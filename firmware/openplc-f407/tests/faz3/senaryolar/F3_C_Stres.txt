@@ -1,0 +1,13 @@
+# C: q3 = a; a basiliyken sayaclar R ile sifirda -> x59=0 -> q0=0 (yuk testi, cikis davranisi sabit)
+SCAN 1
+EXPECT 3 0
+EXPECT 0 0
+IN 0 1
+SCAN 1
+EXPECT 3 1
+WAIT 10000
+EXPECT 0 0
+EXPECT 3 1
+IN 0 0
+SCAN 1
+EXPECT 3 0

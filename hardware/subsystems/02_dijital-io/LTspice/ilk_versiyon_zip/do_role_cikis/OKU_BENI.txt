@@ -1,0 +1,8 @@
+ROLE CIKIS KANALI - GUNCEL DOSYA: ROLE_ULN2003_testi.asc  (2026-11-12)
+MCU pini -> ULN2003A (tek kanal modeli ULN2003_1ch.lib/.asy) -> 24 V role bobini (RCOIL+LCOIL), COM 24 V'a bagli (ic sondurme diyodu).
+Durum LED'i 10k ile bobine paralel. Giris pull-down'u yok (ULN ic 2.7k+7.2k+3k yolu yeterli, bkz. RAPOR_NOTLARI.md).
+Besleme .step ile 20.4 / 24 / 27.6 V. Sonuclar: bobin 6.8 / 8.1 / 9.3 mA, ULN dusumu ~0.7 V, MCU pini ~0.73 mA,
+kapanista OUT = besleme + ~0.7 V. COM baglantisi kaldirilirsa ~1.2 kV sicrama (diyot deneyi).
+Bobin varsayimi 24 V ~200 mW (2.88k, 0.5 H); role secilince datasheet'ten guncellenecek. Aday: Omron G5NB-1A-E.
+
+ESKI (artik kullanilmiyor): eski/ROLE_kanal_testi.* = ULN oncesi BC817 transistorlu ilk deneme.

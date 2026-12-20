@@ -1,0 +1,12 @@
+* RS-485 modelleri (Haberlesme)
+* SM712: asimetrik TVS (+13,3 / -7,5 V). Her hat icin iki ters seri zener ile modellendi.
+.model SM712P D(Is=1e-12 N=1 Rs=0.35 BV=12.6 IBV=1m Cjo=150p)
+.model SM712N D(Is=1e-12 N=1 Rs=0.35 BV=6.8 IBV=1m Cjo=150p)
+* 24 AWG burgulu cift: Z0 = 120 ohm, 6 ns/m, her damar 0,084 ohm/m. direnc iki uca bolunmus, uzunluk LEN (global param)
+.subckt KABLO IA IB OA OB
+RA1 IA am {0.042*LEN}
+RB1 IB bm {0.042*LEN}
+T1 am bm an bn Td={6n*LEN} Z0=120
+RA2 an OA {0.042*LEN}
+RB2 bn OB {0.042*LEN}
+.ends KABLO

@@ -1,0 +1,11 @@
+* Analog IO yaklasik modelleri (LTspice standart kutuphanesinde olmayan parcalar)
+* LM358: LTspice'ta yok -> ayni sinif (tek besleme, girisler GND'yi kapsar) LT1013 dinamik modeli + LM358 tipik offset parametresi
+.subckt LM358 1 2 3 4 5 params: VOS=0
+VOS1 1 1i {VOS}
+X1 1i 2 3 4 5 LT1013
+.ends LM358
+.lib LT1013.sub
+* TVS: SMAJ40CA (40V standoff, ~44.4V kirilma), SMAJ12CA (12V standoff, ~13.3V kirilma) - basit model
+.model SMAJ40CA D(Ron=1 Roff=50Meg Vfwd=44.4 Vrev=44.4 epsilon=6 revepsilon=6 Vpk=40 mfg=generic type=TVS)
+.model SMAJ12CA D(Ron=1 Roff=50Meg Vfwd=13.3 Vrev=13.3 epsilon=2 revepsilon=2 Vpk=12 mfg=generic type=TVS)
+* IRFR024N (DPAK): LTspice'ta yok -> ayni cip TO-220 versiyonu IRFZ24 modeli kullanilir (standard.mos)

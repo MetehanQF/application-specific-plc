@@ -1,0 +1,13 @@
+﻿dal          : stm32f407-port
+HEAD         : 72d0567bda1390b4d5d16502dd1f178ccf8d4531
+taban (main) : 3a6d2c53009a445b19d6cc4ad09e1d27003d79a0
+
+--- git status ---
+ M f407-board-dev/README.md
+ M f407-board-dev/hal/arduino/stm32_f407vg_discovery.cpp
+ M f407-board-dev/manifest.json
+
+--- main sonrasi commitler ---
+72d0567bd 2026-11-04 18:08:00 +0300 Add STM32F407 Discovery dev package and fix dev white screen
+
+--- izlenmeyen dosyalar (patch icinde YOK, dosyalar\ altinda kopyasi var) ---

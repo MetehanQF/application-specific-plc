@@ -1,0 +1,25 @@
+{
+  "deviceBoard": "STM32F407 Discovery Timing (SWD)",
+  "communicationPort": "COM8",
+  "runtimeIpAddress": "",
+  "vendorScreenData": {},
+  "vendorScreenDataByBoard": {
+    "OpenPLC Simulator": {},
+    "STM32F407 Discovery (SWD)": {},
+    "STM32F407 Discovery Timing (SWD)": {}
+  },
+  "selectedPlatformOptions": {},
+  "vppPackagePinsByBoard": {},
+  "persistentStorageByBoard": {
+    "OpenPLC Simulator": {
+      "enabled": false,
+      "path": "",
+      "flushSeconds": 5
+    }
+  },
+  "targetDevice": {
+    "orchestratorId": "",
+    "deviceId": "",
+    "deviceName": ""
+  }
+}

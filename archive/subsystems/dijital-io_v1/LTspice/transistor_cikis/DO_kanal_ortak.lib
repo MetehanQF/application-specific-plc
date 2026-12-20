@@ -1,0 +1,37 @@
+* Dijital cikis (PNP / sourcing) prensip devresi - ortak modeller ve kanal alt devresi
+* LTspice ve ngspice ile calisir. Yaklasik modeller (datasheet degil).
+.model LED_IR D(Is=1e-18 N=1.8 Rs=3)
+.model LED_GRN D(Is=1e-22 N=1.9 Rs=10)
+.model DZ15 D(Is=1e-14 Rs=5 BV=15 IBV=1m)
+.model DFW D(Is=1e-9 N=1.5 Rs=0.05 TT=50n)
+.model QN_OPTO NPN(Is=1e-14 Bf=200 Vaf=80 Cjc=5p Cje=10p Tf=2u)
+.model QP_LIM PNP(Is=1e-14 Bf=200 Vaf=80)
+.model PM_HS PMOS(Level=1 Vto=-2.5 Kp=1.2 Lambda=0.01 Cgso=1n Cgdo=0.3n)
+.model DBODY D(Is=1e-12 Rs=0.02)
+*
+* Pinler: IN(MCU pini) V24 OUT  (0 = lojik ve saha GND, simulasyonda ortak)
+.subckt DO_KANAL IN V24 OUT
+* --- MCU tarafi: 3.3 V pin -> 470R -> opto LED (~4 mA)
+R1 IN A 470
+D1 A K LED_IR
+VSNS K 0 0
+* --- opto fototransistor (CTR ~1): baz akimi = 0.005*IF, Bf=200
+F1 0 BQ VSNS 0.005
+RBE BQ 0 1Meg
+QO C BQ 0 QN_OPTO
+* --- akim olcme sonti ve PNP akim sinirlayici
+RS V24 S 1.0
+RBB S QLB 100
+QL G QLB V24 QP_LIM
+* --- gate surucu: 10k/10k bolucu -> Vsg ~ Vcc/2, 15 V zener koruma
+RGS S G 10k
+RG2 G C 10k
+DZ G S DZ15
+* --- high-side P-MOSFET + govde diyotu
+M1 OUT G S S PM_HS W=1 L=1
+DB OUT S DBODY
+* --- enduktif yük için serbest gecis diyotu ve durum LED'i
+DFW 0 OUT DFW
+RLED OUT L1 10k
+DLED L1 0 LED_GRN
+.ends DO_KANAL

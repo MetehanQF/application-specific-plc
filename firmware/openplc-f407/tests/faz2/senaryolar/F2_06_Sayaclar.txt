@@ -1,0 +1,131 @@
+# baslangic: CTD.Q ve CTUD.QD = (CV<=0) -> 1
+SCAN 1
+EXPECT 0 0
+EXPECT 1 1
+EXPECT 2 0
+EXPECT 3 1
+# d: CTU reset, CTD yukle (CV=3), CTUD reset
+IN 3 1
+SCAN 1
+IN 3 0
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 3 1
+# a 1 darbe: CTU=1, CTUD=1
+IN 0 1
+SCAN 1
+IN 0 0
+SCAN 1
+EXPECT 0 0
+EXPECT 2 0
+EXPECT 3 0
+# a 2. darbe: CTUD=2 -> QU
+IN 0 1
+SCAN 1
+IN 0 0
+SCAN 1
+EXPECT 0 0
+EXPECT 2 1
+# a 3. darbe: CTU=3 -> Q
+IN 0 1
+SCAN 1
+IN 0 0
+SCAN 1
+EXPECT 0 1
+EXPECT 2 1
+# a basili tutulunca tek sayilir (kenar algilama)
+IN 0 1
+SCAN 20
+IN 0 0
+SCAN 1
+EXPECT 0 1
+# d reset sonrasi CTU 0, CTD yeniden 3
+IN 3 1
+SCAN 1
+IN 3 0
+SCAN 1
+EXPECT 0 0
+EXPECT 1 0
+EXPECT 2 0
+EXPECT 3 1
+# a basili tutma: sadece 1 sayim (CTU=1, Q=0)
+IN 0 1
+SCAN 20
+IN 0 0
+SCAN 1
+EXPECT 0 0
+EXPECT 3 0
+# hizli darbe: taramadan kisa darbe kaybolur
+IN 0 1
+IN 0 0
+SCAN 1
+IN 0 1
+IN 0 0
+SCAN 1
+EXPECT 0 0
+# her taramada bir darbe (en hizli gorulebilen): 2 darbe daha -> CTU=3
+IN 0 1
+SCAN 1
+IN 0 0
+SCAN 1
+IN 0 1
+SCAN 1
+IN 0 0
+SCAN 1
+EXPECT 0 1
+# CTD: b ile 3 darbe -> CV=0 -> Q
+IN 1 1
+SCAN 1
+IN 1 0
+SCAN 1
+IN 1 1
+SCAN 1
+IN 1 0
+SCAN 1
+EXPECT 1 0
+IN 1 1
+SCAN 1
+IN 1 0
+SCAN 1
+EXPECT 1 1
+# CTUD: a ve b ayni taramada -> degisim yok
+IN 3 1
+SCAN 1
+IN 3 0
+SCAN 1
+IN 0 1
+SCAN 1
+IN 0 0
+SCAN 1
+IN 0 1
+IN 1 1
+SCAN 1
+IN 0 0
+IN 1 0
+SCAN 1
+EXPECT 2 0
+EXPECT 3 0
+# CTUD: b darbe -> 0 -> QD
+IN 1 1
+SCAN 1
+IN 1 0
+SCAN 1
+EXPECT 3 1
+# CTUD: c (LD) -> CV=PV=2 -> QU
+IN 2 1
+SCAN 1
+IN 2 0
+SCAN 1
+EXPECT 2 1
+EXPECT 3 0
+# CTUD: R (d) LD den once gelir
+IN 2 1
+IN 3 1
+SCAN 1
+EXPECT 2 0
+EXPECT 3 1
+IN 2 0
+IN 3 0
+SCAN 1

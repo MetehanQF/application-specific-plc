@@ -1,0 +1,22 @@
+LTspice 24.1.8 for Windows
+Circuit: C:\Users\meteh\Desktop\PLC Devre\Haberlesme v1.1\LTspice\USB_otomatik_boot.net
+Start Time: Tue Dec  1 10:47:49 2026
+solver = Normal
+Maximum thread count: 20
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 2.395 seconds.
+
+Files loaded:
+C:\Users\meteh\Desktop\PLC Devre\Haberlesme v1.1\LTspice\USB_otomatik_boot.net
+C:\Users\meteh\AppData\Local\LTspice\lib\cmp\standard.bjt
+
+acik_nrst: MIN(V(nrst))=3.29979463222 FROM 0.006 TO 0.015
+acik_boot: MAX(V(boot0))=3.30657640006e-05 FROM 0.006 TO 0.015
+rst1: MAX(V(nrst))=0.00747548323125 FROM 0.036 TO 0.04
+boot_giris: V(boot0)=2.79704519348 at 0.04005
+rst2: MAX(V(nrst))=0.00747548229992 FROM 0.301 TO 0.305
+boot_cikis: V(boot0)=0.00998687977255 at 0.30505
+nrst_son: V(nrst)=3.29986786842 at 0.399

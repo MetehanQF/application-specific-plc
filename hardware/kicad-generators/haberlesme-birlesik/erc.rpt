@@ -1,0 +1,33 @@
+ERC report (2026-12-03T15:37:28, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(218.44 mm, 60.96 mm): Global Label 'PA9_U1TX'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(254.00 mm, 134.62 mm): Global Label 'SWDIO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(254.00 mm, 137.16 mm): Global Label 'SWCLK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(281.94 mm, 135.89 mm): Global Label 'BOOT1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(320.04 mm, 25.40 mm): Global Label 'ETH_MOSI'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(320.04 mm, 27.94 mm): Global Label 'ETH_SCK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(320.04 mm, 93.98 mm): Global Label 'ETH_MISO'
+
+ ** ERC messages: 7  Errors 0  Warnings 7
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

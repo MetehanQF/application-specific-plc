@@ -1,0 +1,9 @@
+# A: a -> q0
+SCAN 1
+EXPECT 0 0
+IN 0 1
+SCAN 1
+EXPECT 0 1
+IN 0 0
+SCAN 1
+EXPECT 0 0
